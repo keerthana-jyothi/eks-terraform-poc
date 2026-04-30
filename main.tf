@@ -25,6 +25,6 @@ module "vpc" {
 
 module "eks" {
   source       = "./Module/EKS"
-  subnet_ids   = module.vpc.public_subnet_ids
+  subnet_ids = ["subnet-12345678"]
   cluster_name = "my-eks-cluster"
 }
